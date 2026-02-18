@@ -1,0 +1,7 @@
+samples:
+  - ecoli_k12
+
+fastq_dir: "data/fastq"
+reference_fasta: "data/reference/genome.fa"
+
+
